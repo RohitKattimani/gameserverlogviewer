@@ -1,0 +1,199 @@
+[INFO] [chat] [LootKing]: focus wings!!
+[ADMIN] [objects] Admin 'ROKA' moved objects 'CastleGate' at coordinates (108, 84, -87)
+[INFO] [combat] Player 'RogueAI' killed 'PixelNinja' with 'Sword'
+[INFO] [combat] Player 'SpeedDemon' killed 'RogueAI' with 'Crossbow'
+[INFO] [auth] Player 'GhostSniper' connected from 82.115.205.112
+[INFO] [combat] Player 'WallClipper' killed 'KnightRider' with 'Sword'
+[ADMIN] [objects] Admin 'DarkOverseer' moved objects 'CastleGate' at coordinates (312, 76, -101)
+[INFO] [combat] Player 'FireStorm' killed 'PixelNinja' with 'Sword'
+[ALERT] [anticheat] Player 'KnightRider' suspicious packet modification detected
+[INFO] [chat] [SpeedDemon]: team up?
+[ADMIN] [event] Admin 'AdminBot' created global event: "Double XP Weekend"
+[ADMIN] [objects] Admin 'AdminBot' placed objects 'DragonStatue' at coordinates (391, 60, -70)
+[INFO] [chat] [NoobMaster69]: need healer asap!
+[ALERT] [anticheat] Player 'SpeedDemon' auto-banned for repeated violations (speed hacks)
+[ALERT] [anticheat] Player 'MageMaster' attempted illegal block clipping
+[INFO] [auth] Player 'xXProGamerXx' disconnected from 246.94.4.108
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [chat] [PixelNinja]: need healer asap!
+[INFO] [combat] Player 'WallClipper' killed 'Zombie' with 'MagicStaff'
+[WARN] [anticheat] Player 'FireStorm' flagged for abnormal movement speed
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [combat] Player 'BuilderPro' killed 'DragonSlayer99' with 'Crossbow'
+[INFO] [server] Tick rate stable at 20 TPS
+[INFO] [server] Tick rate stable at 20 TPS
+[ADMIN] [objects] Admin 'AdminBot' moved objects 'DragonStatue' at coordinates (402, 74, -174)
+[INFO] [auth] Player 'PixelNinja' connected from 96.162.155.72
+[INFO] [combat] Player 'GhostSniper' killed 'LootKing' with 'MagicStaff'
+[INFO] [server] Tick rate stable at 19 TPS
+[ADMIN] [objects] Admin 'ModJane' deleted objects 'DragonStatue' at coordinates (470, 50, -130)
+[INFO] [chat] [MageMaster]: lol gg noobs
+[INFO] [auth] Player 'GhostSniper' connected from 124.47.213.244
+[INFO] [server] Tick rate stable at 20 TPS
+[ADMIN] [event] Admin 'AdminBot' ended event: "Survival Challenge"
+[INFO] [chat] [RogueAI]: lol gg noobs
+[ALERT] [anticheat] Player 'SpeedDemon' attempted illegal block clipping
+[INFO] [auth] Player 'GhostSniper' connected from 44.103.185.69
+[ALERT] [anticheat] Player 'DragonSlayer99' suspicious packet modification detected
+[INFO] [combat] Player 'SpeedDemon' killed 'FireStorm' with 'MagicStaff'
+[INFO] [server] Tick rate stable at 19 TPS
+[INFO] [combat] Player 'FireStorm' killed 'RogueAI' with 'Sword'
+[INFO] [chat] [SpeedDemon]: don’t steal my loot!
+[ADMIN] [objects] Admin 'DarkOverseer' moved objects 'CastleGate' at coordinates (292, 79, -125)
+[INFO] [combat] Player 'PixelNinja' killed 'LootKing' with 'Crossbow'
+[ADMIN] [objects] Admin 'ModJane' moved objects 'CastleGate' at coordinates (148, 74, -115)
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [server] Tick rate stable at 20 TPS
+[INFO] [auth] Player 'RogueAI' disconnected from 154.79.121.237
+[ALERT] [anticheat] Player 'IceQueen' suspicious packet modification detected
+[ADMIN] [objects] Admin 'AdminBot' deleted objects 'DragonStatue' at coordinates (111, 89, -156)
+[ADMIN] [event] Admin 'DarkOverseer' ended event: "PvP Tournament"
+[ADMIN] [objects] Admin 'GameMaster01' deleted objects 'CastleGate' at coordinates (411, 62, -53)
+[ADMIN] [objects] Admin 'AdminBot' moved objects 'MagicPortal' at coordinates (401, 82, -145)
+[ADMIN] [objects] Admin 'GameMaster01' placed objects 'CastleGate' at coordinates (273, 62, -70)
+[ADMIN] [objects] Admin 'ROKA' deleted objects 'TreasureChest01' at coordinates (288, 50, -58)
+[ALERT] [anticheat] Player 'LootKing' suspicious packet modification detected
+[ADMIN] [objects] Admin 'DarkOverseer' placed objects 'TreasureChest01' at coordinates (350, 68, -89)
+[INFO] [server] Tick rate stable at 20 TPS
+[INFO] [auth] Player 'LootKing' disconnected from 187.203.102.244
+[INFO] [auth] Player 'IceQueen' disconnected from 67.146.173.128
+[INFO] [chat] [SpeedDemon]: lol gg noobs
+[INFO] [auth] Player 'FireStorm' connected from 121.93.237.60
+[INFO] [server] Tick rate stable at 18 TPS
+[ALERT] [anticheat] Player 'SpeedDemon' aimbot detected in PvP
+[ADMIN] [objects] Admin 'AdminBot' placed objects 'CastleGate' at coordinates (130, 68, -150)
+[ALERT] [anticheat] Player 'KnightRider' aimbot detected in PvP
+[INFO] [server] Tick rate stable at 18 TPS
+[ADMIN] [objects] Admin 'ModJane' placed objects 'TreasureChest01' at coordinates (495, 73, -158)
+[ALERT] [anticheat] Player 'WallClipper' suspicious packet modification detected
+[INFO] [chat] [PixelNinja]: anyone up for a raid?
+[ADMIN] [event] Admin 'AdminBot' created global event: "Treasure Hunt"
+[INFO] [auth] Player 'PixelNinja' connected from 236.66.121.168
+[INFO] [combat] Player 'SpeedDemon' killed 'WallClipper' with 'Bow'
+[ALERT] [anticheat] Player 'ShadowHunter' attempted illegal block clipping
+[ALERT] [anticheat] Player 'DragonSlayer99' aimbot detected in PvP
+[INFO] [combat] Player 'PixelNinja' killed 'GhostSniper' with 'Sword'
+[INFO] [combat] Player 'LootKing' killed 'MageMaster' with 'Sword'
+[INFO] [auth] Player 'KnightRider' connected from 41.26.54.182
+[ADMIN] [objects] Admin 'ModJane' placed objects 'EventBanner' at coordinates (398, 81, -70)
+[ADMIN] [event] Admin 'ModJane' created global event: "Ancient Dragon Raid"
+[INFO] [chat] [MageMaster]: where’s the boss?
+[ALERT] [anticheat] Player 'LootKing' suspicious packet modification detected
+[ALERT] [anticheat] Player 'SpeedDemon' aimbot detected in PvP
+[INFO] [server] Tick rate stable at 19 TPS
+[INFO] [combat] Player 'LootKing' killed 'Boss' with 'Crossbow'
+[INFO] [server] Tick rate stable at 19 TPS
+[ADMIN] [objects] Admin 'AdminBot' placed objects 'MagicPortal' at coordinates (488, 63, -66)
+[INFO] [chat] [GhostSniper]: ez win incoming
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [server] Tick rate stable at 20 TPS
+[INFO] [combat] Player 'SpeedDemon' killed 'xXProGamerXx' with 'Sword'
+[INFO] [auth] Player 'ShadowHunter' disconnected from 14.154.24.218
+[ADMIN] [event] Admin 'GameMaster01' started boss event: "Double XP Weekend"
+[INFO] [server] Tick rate stable at 20 TPS
+[ALERT] [anticheat] Player 'MageMaster' suspicious packet modification detected
+[ADMIN] [objects] Admin 'ROKA' deleted objects 'TreasureChest01' at coordinates (274, 53, -177)
+[INFO] [server] Tick rate stable at 20 TPS
+[ADMIN] [event] Admin 'ROKA' started boss event: "Survival Challenge"
+[INFO] [server] Tick rate stable at 19 TPS
+[INFO] [server] Tick rate stable at 19 TPS
+[ADMIN] [objects] Admin 'GameMaster01' moved objects 'MagicPortal' at coordinates (135, 83, -156)
+[ADMIN] [objects] Admin 'GameMaster01' deleted objects 'TreasureChest01' at coordinates (228, 66, -109)
+[INFO] [combat] Player 'FireStorm' killed 'NoobMaster69' with 'MagicStaff'
+[INFO] [auth] Player 'FireStorm' disconnected from 86.50.141.252
+[ALERT] [anticheat] Player 'FireStorm' auto-banned for repeated violations (speed hacks)
+[INFO] [chat] [PixelNinja]: anyone up for a raid?
+[ADMIN] [objects] Admin 'DarkOverseer' deleted objects 'CastleGate' at coordinates (226, 62, -181)
+[ALERT] [anticheat] Player 'ShadowHunter' suspicious packet modification detected
+[ALERT] [anticheat] Player 'PixelNinja' auto-banned for repeated violations (speed hacks)
+[ALERT] [anticheat] Player 'FireStorm' suspicious packet modification detected
+[INFO] [combat] Player 'KnightRider' killed 'Skeleton' with 'MagicStaff'
+[INFO] [server] Tick rate stable at 20 TPS
+[ADMIN] [objects] Admin 'ROKA' moved objects 'MagicPortal' at coordinates (433, 75, -87)
+[ALERT] [anticheat] Player 'BuilderPro' attempted illegal block clipping
+[ADMIN] [event] Admin 'ModJane' created global event: "PvP Tournament"
+[INFO] [chat] [KnightRider]: where’s the boss?
+[WARN] [anticheat] Player 'ShadowHunter' flagged for abnormal movement speed
+[ADMIN] [event] Admin 'DarkOverseer' started boss event: "Ancient Dragon Raid"
+[ADMIN] [objects] Admin 'ModJane' placed objects 'DragonStatue' at coordinates (201, 77, -88)
+[ADMIN] [objects] Admin 'ROKA' placed objects 'EventBanner' at coordinates (390, 81, -132)
+[ADMIN] [event] Admin 'ModJane' started boss event: "PvP Tournament"
+[ADMIN] [event] Admin 'ROKA' created global event: "Ancient Dragon Raid"
+[INFO] [chat] [ShadowHunter]: lol gg noobs
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [chat] [ShadowHunter]: team up?
+[INFO] [chat] [NoobMaster69]: need healer asap!
+[ADMIN] [event] Admin 'AdminBot' ended event: "Ancient Dragon Raid"
+[INFO] [combat] Player 'RogueAI' killed 'ShadowHunter' with 'MagicStaff'
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [server] Tick rate stable at 18 TPS
+[ADMIN] [objects] Admin 'GameMaster01' placed objects 'MagicPortal' at coordinates (266, 79, -51)
+[INFO] [combat] Player 'FireStorm' killed 'xXProGamerXx' with 'MagicStaff'
+[ADMIN] [objects] Admin 'DarkOverseer' deleted objects 'DragonStatue' at coordinates (207, 72, -108)
+[INFO] [server] Tick rate stable at 20 TPS
+[ALERT] [anticheat] Player 'GhostSniper' aimbot detected in PvP
+[INFO] [server] Tick rate stable at 18 TPS
+[ADMIN] [objects] Admin 'AdminBot' moved objects 'EventBanner' at coordinates (495, 72, -137)
+[ADMIN] [objects] Admin 'AdminBot' placed objects 'CastleGate' at coordinates (475, 53, -81)
+[ALERT] [anticheat] Player 'BuilderPro' attempted illegal block clipping
+[INFO] [auth] Player 'NoobMaster69' connected from 238.191.86.106
+[INFO] [auth] Player 'LootKing' connected from 160.138.197.153
+[ADMIN] [objects] Admin 'ModJane' deleted objects 'MagicPortal' at coordinates (419, 58, -91)
+[ALERT] [anticheat] Player 'KnightRider' auto-banned for repeated violations (speed hacks)
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [server] Tick rate stable at 19 TPS
+[ALERT] [anticheat] Player 'SpeedDemon' auto-banned for repeated violations (speed hacks)
+[ALERT] [anticheat] Player 'KnightRider' suspicious packet modification detected
+[ADMIN] [objects] Admin 'GameMaster01' deleted objects 'TreasureChest01' at coordinates (417, 79, -123)
+[ADMIN] [event] Admin 'AdminBot' ended event: "Double XP Weekend"
+[INFO] [server] Tick rate stable at 18 TPS
+[ADMIN] [event] Admin 'ROKA' ended event: "PvP Tournament"
+[ADMIN] [event] Admin 'DarkOverseer' created global event: "Ancient Dragon Raid"
+[ALERT] [anticheat] Player 'FireStorm' auto-banned for repeated violations (speed hacks)
+[ADMIN] [objects] Admin 'ModJane' placed objects 'MagicPortal' at coordinates (171, 71, -176)
+[ADMIN] [event] Admin 'AdminBot' ended event: "PvP Tournament"
+[ADMIN] [objects] Admin 'ModJane' placed objects 'DragonStatue' at coordinates (418, 63, -80)
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [server] Tick rate stable at 18 TPS
+[INFO] [chat] [GhostSniper]: ez win incoming
+[INFO] [chat] [GhostSniper]: need healer asap!
+[INFO] [auth] Player 'FireStorm' connected from 18.158.154.79
+[ALERT] [anticheat] Player 'RogueAI' auto-banned for repeated violations (speed hacks)
+[INFO] [server] Tick rate stable at 19 TPS
+[ALERT] [anticheat] Player 'DragonSlayer99' attempted illegal block clipping
+[INFO] [combat] Player 'MageMaster' killed 'PixelNinja' with 'Sword'
+[INFO] [combat] Player 'PixelNinja' killed 'NoobMaster69' with 'MagicStaff'
+[ADMIN] [objects] Admin 'DarkOverseer' moved objects 'CastleGate' at coordinates (420, 84, -59)
+[ADMIN] [objects] Admin 'DarkOverseer' deleted objects 'EventBanner' at coordinates (402, 53, -84)
+[INFO] [auth] Player 'PixelNinja' connected from 38.103.248.103
+[INFO] [auth] Player 'WallClipper' disconnected from 132.218.201.238
+[INFO] [combat] Player 'WallClipper' killed 'IceQueen' with 'MagicStaff'
+[INFO] [chat] [FireStorm]: don’t steal my loot!
+[INFO] [server] Tick rate stable at 18 TPS
+[ADMIN] [event] Admin 'GameMaster01' created global event: "Treasure Hunt"
+[INFO] [combat] Player 'RogueAI' killed 'BuilderPro' with 'MagicStaff'
+[ADMIN] [objects] Admin 'AdminBot' moved objects 'EventBanner' at coordinates (222, 79, -100)
+[INFO] [auth] Player 'xXProGamerXx' connected from 55.78.47.252
+[INFO] [server] Tick rate stable at 20 TPS
+[ADMIN] [objects] Admin 'ROKA' placed objects 'DragonStatue' at coordinates (218, 71, -95)
+[INFO] [chat] [IceQueen]: need healer asap!
+[INFO] [chat] [KnightRider]: lol gg noobs
+[INFO] [chat] [RogueAI]: anyone up for a raid?
+[ADMIN] [event] Admin 'GameMaster01' started boss event: "PvP Tournament"
+[WARN] [anticheat] Player 'FireStorm' flagged for abnormal movement speed
+[INFO] [combat] Player 'DragonSlayer99' killed 'Boss' with 'MagicStaff'
+[ADMIN] [event] Admin 'ModJane' started boss event: "Double XP Weekend"
+[INFO] [server] Tick rate stable at 20 TPS
+[INFO] [combat] Player 'GhostSniper' killed 'MageMaster' with 'Crossbow'
+[ALERT] [anticheat] Player 'NoobMaster69' auto-banned for repeated violations (speed hacks)
+[ADMIN] [objects] Admin 'ModJane' placed objects 'TreasureChest01' at coordinates (195, 80, -137)
+[INFO] [combat] Player 'DragonSlayer99' killed 'FireStorm' with 'Sword'
+[ALERT] [anticheat] Player 'WallClipper' aimbot detected in PvP
+[ADMIN] [objects] Admin 'AdminBot' placed objects 'EventBanner' at coordinates (171, 62, -73)
+[ADMIN] [objects] Admin 'DarkOverseer' moved objects 'CastleGate' at coordinates (337, 62, -150)
+[ALERT] [anticheat] Player 'KnightRider' aimbot detected in PvP
+[INFO] [auth] Player 'RogueAI' connected from 124.143.62.84
+[ALERT] [anticheat] Player 'IceQueen' auto-banned for repeated violations (speed hacks)
+[ADMIN] [objects] Admin 'DarkOverseer' moved objects 'TreasureChest01' at coordinates (316, 68, -110)
+[INFO] [server] Tick rate stable at 20 TPS
